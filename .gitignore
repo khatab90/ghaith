@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+build/
+build-onefile/
+dist/
+dist-onefile/
+release/
+*.log
+.pytest_cache/
+.venv/
+venv/
+selftest-*.txt

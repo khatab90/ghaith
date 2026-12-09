@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#2563EB"/>
+  <!-- dark lower half: the low-light scene -->
+  <path d="M8 150h240v42a56 56 0 0 1-56 56H64a56 56 0 0 1-56-56z" fill="#1E3A8A"/>
+  <!-- rising light -->
+  <path d="M70 150a58 58 0 0 1 116 0z" fill="#FFFFFF"/>
+  <path d="M8 150h240" stroke="#93C5FD" stroke-width="6"/>
+  <!-- rays -->
+  <g stroke="#FFFFFF" stroke-width="12" stroke-linecap="round">
+    <path d="M128 40v22"/>
+    <path d="M58 70l15 15"/>
+    <path d="M198 70l-15 15"/>
+    <path d="M34 130h20"/>
+    <path d="M202 130h20"/>
+  </g>
+  <!-- reflection lines -->
+  <g stroke="#93C5FD" stroke-width="10" stroke-linecap="round">
+    <path d="M78 186h100"/>
+    <path d="M100 212h56"/>
+  </g>
+</svg>
